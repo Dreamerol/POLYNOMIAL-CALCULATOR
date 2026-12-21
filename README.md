@@ -19,16 +19,6 @@
 
 
 
-
-<br>
-
-
-
-
-
-
-
-
 <div align="center">
 
 <a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI/">
@@ -46,11 +36,6 @@
 
 
 
-
-
-<br>
-
-<br>
 
 <br>
 
@@ -77,28 +62,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 </a>
 
 </div>
-
-
-
-
-
-
-
-
-
-
-<br>
-
-
-
-
-
-
-
-
-
-
-
 
 
 
